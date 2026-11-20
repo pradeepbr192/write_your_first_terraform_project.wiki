@@ -7,4 +7,8 @@
 5. For my practice, i downloaded **Ubuntu Server 26.04.1 (64bit)**. While starting the OS, we can go with non GUI version to reduce RAM usage.
 
 
-Connecting 
+**# Connecting to Ubuntu server from Windows Power Shell or Putty via SSH**
+
+1. Copy/Identify the IP address of the Ubuntu server.
+2. Launch Power Shell and give the command **ssh osboxes@120.0.0.1 -p 2222** . Give the user name and password and you can access the Ubuntu server from   
+   Power Shell or Putty.
